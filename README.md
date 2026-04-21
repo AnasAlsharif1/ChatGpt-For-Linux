@@ -1,2 +1,2 @@
-# ChatGpt-For-Linux
-#ChatGpt For Ubuntu #Linux Mint
+# ChatGpt-For-Linux-Desktop-Application
+#ChatGpt For Ubuntu #Linux Mint #Desktop Application
